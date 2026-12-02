@@ -19,10 +19,7 @@ async function getRecommendations({ query, method, limit }) {
   }
 
   const payload = await response.json()
-  if (
-    !payload ||
-    !Array.isArray(payload.results) ||
-    payload.results.some(
+  if (!payload || !Array.isArray(payload.results) || payload.results.some(
       (movie) =>
         !movie ||
         typeof movie.movie_id !== 'string' ||

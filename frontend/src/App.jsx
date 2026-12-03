@@ -84,58 +84,61 @@ function App() {
         <h1>Movie Recommender System</h1>
       </header>
       <div className="description">
-        <p>Describe what you feel like watching to get ranked movie suggestions.</p>
+        <p>What would you like to watch? Describe what you feel like watching to get ranked movie suggestions.</p>
       </div>
       <form onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="method">Ranking method</label>
-          <select
-            id="method"
-            name="method"
-            value={method}
-            onChange={(event) => setMethod(event.target.value)}
-          >
-            <option value="bm25">BM25</option>
-            <option value="tfidf">TF-IDF</option>
-          </select>
+        <div className="settings-row">
+          <div className="setting">
+            <label htmlFor="method">Ranking method</label>
+            <select
+              id="method"
+              name="method"
+              value={method}
+              onChange={(event) => setMethod(event.target.value)}
+            >
+              <option value="bm25">BM25</option>
+              <option value="tfidf">TF-IDF</option>
+            </select>
+          </div>
+
+          <div className="setting">
+            <label htmlFor="limit">Number of recommendations</label>
+            <input
+              id="limit"
+              name="limit"
+              type="number"
+              min="1"
+              max="40"
+              value={limit}
+              onChange={(event) => setLimit(event.target.value)}
+              required
+            />
+          </div>
         </div>
 
-        <div>
-          <label htmlFor="limit">Number of recommendations</label>
-          <input
-            id="limit"
-            name="limit"
-            type="number"
-            min="1"
-            max="50"
-            value={limit}
-            onChange={(event) => setLimit(event.target.value)}
-            required
-          />
-        </div>
-        
-        <div>
-          <label htmlFor="query">What would you like to watch?</label>
-          <textarea
-            id="query"
-            name="query"
-            rows="3"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="Try: An action movie with a big plot twist"
-            required
-          />
-        </div>
+        <div className="search-row">
+          <div className="query-field">
+            <textarea
+              id="query"
+              name="query"
+              rows="3"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Try: An action movie with a big plot twist"
+              required
+            />
+          </div>
 
-        <button type="submit" disabled={isLoading}>
-          {isLoading ? 'Searching...' : 'Find movies'}
-        </button>
+          <button type="submit" disabled={isLoading}>
+            {isLoading ? 'Searching...' : 'Find movies'}
+          </button>
+        </div>
       </form>
 
       {error && <p role="alert">{error}</p>}
 
       <section aria-labelledby="results-heading">
-        <h2 id="results-heading">Recommendations</h2>
+        <h2 id="results-heading">Your Recommendations</h2>
         {isLoading && <p>Loading recommendations...</p>}
         {!isLoading && hasSearched && results.length === 0 && (
           <p>No matching movies found.</p>

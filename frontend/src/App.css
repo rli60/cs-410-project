@@ -16,7 +16,7 @@ body {
 }
 
 main {
-    width: min(90vw, 640px);
+    width: min(92vw, 900px);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -39,21 +39,57 @@ form {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: 16px;
 }
 
-form > div {
-    width: min(100%, 420px);
+.settings-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.setting {
+    width: min(28%, 200px);
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 6px;
 }
 
-form textarea,
-form select,
-form input {
+.setting select,
+.setting input {
     width: 100%;
+    text-align: center;
+}
+
+.setting select {
+    text-align-last: center;
+}
+
+.search-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    width: 100%;
+}
+
+.query-field {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+}
+
+.query-field textarea {
+    width: 100%;
+}
+
+.search-row button {
+    flex-shrink: 0;
 }
 
 section {
@@ -67,4 +103,23 @@ section ol {
     width: fit-content;
     max-width: 100%;
     text-align: left;
+}
+
+@media (max-width: 560px) {
+    .settings-row {
+        gap: 12px;
+    }
+
+    .setting {
+        width: min(44%, 170px);
+    }
+
+    .search-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-row button {
+        align-self: flex-end;
+    }
 }

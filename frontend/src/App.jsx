@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import './App.css'
 
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '/api').replace(/\/$/, '')
 
@@ -81,23 +82,11 @@ function App() {
     <main>
       <header>
         <h1>Movie Recommender System</h1>
-        <p>Describe what you feel like watching to get ranked movie suggestions.</p>
       </header>
-
+      <div className="description">
+        <p>Describe what you feel like watching to get ranked movie suggestions.</p>
+      </div>
       <form onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="query">What would you like to watch?</label>
-          <textarea
-            id="query"
-            name="query"
-            rows="3"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="A funny family movie with a plot twist"
-            required
-          />
-        </div>
-
         <div>
           <label htmlFor="method">Ranking method</label>
           <select
@@ -121,6 +110,19 @@ function App() {
             max="50"
             value={limit}
             onChange={(event) => setLimit(event.target.value)}
+            required
+          />
+        </div>
+        
+        <div>
+          <label htmlFor="query">What would you like to watch?</label>
+          <textarea
+            id="query"
+            name="query"
+            rows="3"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Try: An action movie with a big plot twist"
             required
           />
         </div>

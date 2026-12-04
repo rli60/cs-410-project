@@ -12,11 +12,14 @@ async function getRecommendations({ query, method, limit }) {
 
   if (!response.ok) {
     const details = await response.text()
-    throw new Error(
-      details
-        ? `Request failed (${response.status}): ${details}`
-        : `Request failed (${response.status} ${response.statusText})`,
-    )
+
+    if (details) {
+      throw new Error(`Request failed (${response.status}): ${details}`);
+    } else {
+      throw new Error(
+        `Request failed (${response.status} ${response.statusText})`
+      );
+    }
   }
 
   const payload = await response.json()
@@ -59,19 +62,16 @@ function App() {
     setResults([])
     setHasSearched(true)
 
+    // Fetch recommendations from the API
     try {
-      const recommendations = await getRecommendations({
-        query: trimmedQuery,
-        method,
-        limit: Number(limit),
-      })
+      const recommendations = await getRecommendations({ query: trimmedQuery, method, limit: Number(limit) })
       setResults(recommendations)
     } catch (requestError) {
-      setError(
-        requestError instanceof Error
-          ? requestError.message
-          : 'Unable to load recommendations.',
-      )
+      if (requestError instanceof Error) {
+        setError(requestError.message);
+      } else {
+        setError('Unable to load recommendations.');
+      }
     } finally {
       setIsLoading(false)
     }

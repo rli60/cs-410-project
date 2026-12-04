@@ -107,7 +107,7 @@ function App() {
               name="limit"
               type="number"
               min="1"
-              max="40"
+              max="50"
               value={limit}
               onChange={(event) => setLimit(event.target.value)}
               required
@@ -129,8 +129,8 @@ function App() {
           </div>
         </div>
         <button type="submit" disabled={isLoading}>
-            Find movies
-        </button>
+            {isLoading ? 'Searching...' : 'Find movies'}
+          </button>
       </form>
 
       {error && <p role="alert">{error}</p>}

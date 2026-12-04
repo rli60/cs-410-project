@@ -57,7 +57,7 @@ function App() {
     setIsLoading(true)
     setError('')
     setResults([])
-    setHasSearched(false)
+    setHasSearched(true)
 
     try {
       const recommendations = await getRecommendations({
@@ -66,7 +66,6 @@ function App() {
         limit: Number(limit),
       })
       setResults(recommendations)
-      setHasSearched(true)
     } catch (requestError) {
       setError(
         requestError instanceof Error
@@ -128,32 +127,31 @@ function App() {
               required
             />
           </div>
-
-          <button type="submit" disabled={isLoading}>
+        </div>
+        <button type="submit" disabled={isLoading}>
             {isLoading ? 'Searching...' : 'Find movies'}
           </button>
-        </div>
       </form>
 
       {error && <p role="alert">{error}</p>}
 
-      <section aria-labelledby="results-heading">
-        <h2 id="results-heading">Your Recommendations</h2>
-        {isLoading && <p>Loading recommendations...</p>}
-        {!isLoading && hasSearched && results.length === 0 && (
-          <p>No matching movies found.</p>
-        )}
-        {!isLoading && results.length > 0 && (
-          <ol>
-            {results.map((movie) => (
-              <li key={movie.movie_id}>
-                <strong>{movie.title}</strong>
-                <span> (score: {movie.score.toFixed(3)})</span>
-              </li>
-            ))}
-          </ol>
-        )}
-      </section>
+      {hasSearched && (
+        <section aria-labelledby="results-heading">
+          <h2 id="results-heading">Your Recommendations</h2>
+          {isLoading && <p>Loading recommendations...</p>}
+          {!isLoading && results.length === 0 && <p>No matching movies found.</p>}
+          {!isLoading && results.length > 0 && (
+            <ol>
+              {results.map((movie) => (
+                <li key={movie.movie_id}>
+                  <strong>{movie.title}</strong>
+                  <span> (score: {movie.score.toFixed(3)})</span>
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+      )}
     </main>
   )
 }

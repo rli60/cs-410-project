@@ -129,8 +129,8 @@ function App() {
           </div>
         </div>
         <button type="submit" disabled={isLoading}>
-            {isLoading ? 'Searching...' : 'Find movies'}
-          </button>
+            Find movies
+        </button>
       </form>
 
       {error && <p role="alert">{error}</p>}

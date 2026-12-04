@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+    background-color: #202a44;
+    color: #fefbea;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    font-family: 'Inter', system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+input,
+select,
+textarea {
+    background-color: #fefbea;
+    color: #202a44;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 16px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+    line-height: 1.5;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+main {
+    width: min(92vw, 900px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    background-color: #f2b24c;
+    color: #1a1203;
+    border: 0;
+    border-radius: 12px;
+    padding: 14px 28px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s, transform 0.1s;
+}
+
+header, 
+.description {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.description {
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.settings-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.setting {
+    width: min(28%, 230px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.setting select,
+.setting input {
+    width: 100%;
+    text-align: center;
+}
+
+.setting select {
+    text-align-last: center;
+}
+
+.search-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    width: 100%;
+}
+
+.query-field {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+}
+
+.query-field textarea {
+    width: 100%;
+}
+
+.search-row button {
+    flex-shrink: 0;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+section ol {
+    width: fit-content;
+    max-width: 100%;
+    text-align: left;
+}
+
+@media (max-width: 560px) {
+    .settings-row {
+        gap: 12px;
+    }
+
+    .setting {
+        width: min(44%, 170px);
+    }
+
+    .search-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-row button {
+        align-self: flex-end;
+    }
+}

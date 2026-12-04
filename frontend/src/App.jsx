@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import './App.css'
 
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '/api').replace(/\/$/, '')
 
@@ -11,11 +12,14 @@ async function getRecommendations({ query, method, limit }) {
 
   if (!response.ok) {
     const details = await response.text()
-    throw new Error(
-      details
-        ? `Request failed (${response.status}): ${details}`
-        : `Request failed (${response.status} ${response.statusText})`,
-    )
+
+    if (details) {
+      throw new Error(`Request failed (${response.status}): ${details}`);
+    } else {
+      throw new Error(
+        `Request failed (${response.status} ${response.statusText})`
+      );
+    }
   }
 
   const payload = await response.json()
@@ -56,22 +60,18 @@ function App() {
     setIsLoading(true)
     setError('')
     setResults([])
-    setHasSearched(false)
+    setHasSearched(true)
 
+    // Fetch recommendations from the API
     try {
-      const recommendations = await getRecommendations({
-        query: trimmedQuery,
-        method,
-        limit: Number(limit),
-      })
+      const recommendations = await getRecommendations({ query: trimmedQuery, method, limit: Number(limit) })
       setResults(recommendations)
-      setHasSearched(true)
     } catch (requestError) {
-      setError(
-        requestError instanceof Error
-          ? requestError.message
-          : 'Unable to load recommendations.',
-      )
+      if (requestError instanceof Error) {
+        setError(requestError.message);
+      } else {
+        setError('Unable to load recommendations.');
+      }
     } finally {
       setIsLoading(false)
     }
@@ -81,74 +81,77 @@ function App() {
     <main>
       <header>
         <h1>Movie Recommender System</h1>
-        <p>Describe what you feel like watching to get ranked movie suggestions.</p>
       </header>
-
+      <div className="description">
+        <p>What would you like to watch? Describe what you feel like watching to get ranked movie suggestions.</p>
+      </div>
       <form onSubmit={handleSubmit}>
-        <div>
-          <label htmlFor="query">What would you like to watch?</label>
-          <textarea
-            id="query"
-            name="query"
-            rows="3"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="A funny family movie with a plot twist"
-            required
-          />
+        <div className="settings-row">
+          <div className="setting">
+            <label htmlFor="method">Ranking method</label>
+            <select
+              id="method"
+              name="method"
+              value={method}
+              onChange={(event) => setMethod(event.target.value)}
+            >
+              <option value="bm25">BM25</option>
+              <option value="tfidf">TF-IDF</option>
+            </select>
+          </div>
+
+          <div className="setting">
+            <label htmlFor="limit">Number of recommendations</label>
+            <input
+              id="limit"
+              name="limit"
+              type="number"
+              min="1"
+              max="40"
+              value={limit}
+              onChange={(event) => setLimit(event.target.value)}
+              required
+            />
+          </div>
         </div>
 
-        <div>
-          <label htmlFor="method">Ranking method</label>
-          <select
-            id="method"
-            name="method"
-            value={method}
-            onChange={(event) => setMethod(event.target.value)}
-          >
-            <option value="bm25">BM25</option>
-            <option value="tfidf">TF-IDF</option>
-          </select>
+        <div className="search-row">
+          <div className="query-field">
+            <textarea
+              id="query"
+              name="query"
+              rows="3"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Try: An action movie with a big plot twist"
+              required
+            />
+          </div>
         </div>
-
-        <div>
-          <label htmlFor="limit">Number of recommendations</label>
-          <input
-            id="limit"
-            name="limit"
-            type="number"
-            min="1"
-            max="50"
-            value={limit}
-            onChange={(event) => setLimit(event.target.value)}
-            required
-          />
-        </div>
-
         <button type="submit" disabled={isLoading}>
-          {isLoading ? 'Searching...' : 'Find movies'}
-        </button>
+            {isLoading ? 'Searching...' : 'Find movies'}
+          </button>
       </form>
 
       {error && <p role="alert">{error}</p>}
 
-      <section aria-labelledby="results-heading">
-        <h2 id="results-heading">Recommendations</h2>
-        {isLoading && <p>Loading recommendations...</p>}
-        {!isLoading && hasSearched && results.length === 0 && (
-          <p>No matching movies found.</p>
-        )}
-        {!isLoading && results.length > 0 && (
-          <ol>
-            {results.map((movie) => (
-              <li key={movie.movie_id}>
-                <strong>{movie.title}</strong>
-                <span> (score: {movie.score.toFixed(3)})</span>
-              </li>
-            ))}
-          </ol>
-        )}
-      </section>
+      {hasSearched && (
+        <section aria-labelledby="results-heading">
+          <h2 id="results-heading">Your Recommendations</h2>
+          {isLoading && <p>Loading recommendations...</p>}
+          {!isLoading && results.length === 0 && <p>No matching movies found.</p>}
+          {!isLoading && results.length > 0 && (
+            <ol>
+              {results.map((movie) => (
+                <li key={movie.movie_id}>
+                  <strong>{movie.title}</strong>
+                  <span> (score: {movie.score.toFixed(3)})</span>
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+      )}
     </main>
   )
 }

@@ -6,7 +6,7 @@ from backend.ranking import Index, load_cleaned
 
 app = FastAPI(title="Movie Recommender API")
 
-# Load and index the catalog once, rather than rebuilding it for every request
+# Load and index the catalog once rather than rebuilding it for every request
 data_path = Path(__file__).resolve().parents[1] / "data" / "movies_cleaned.csv"
 index = Index(load_cleaned(data_path))
 
@@ -32,17 +32,23 @@ def recommendations(request: RecommendationRequest):
     query = request.query.strip()
     if not query:
         return {"results": []}
+    
+    if request.method == "bm25":
+        search = index.search_bm25
+    else:
+        search = index.search_tfidf
 
-    search = index.search_bm25 if request.method == "bm25" else index.search_tfidf
     hits = search(query, request.limit)
 
+    results = []
+
+    for movie_id, score in hits:
+        results.append({
+            "movie_id": str(movie_id),
+            "title": index.titles[movie_id],
+            "score": float(score),
+        })
+
     return {
-        "results": [
-            {
-                "movie_id": str(movie_id),
-                "title": index.titles[movie_id],
-                "score": float(score),
-            }
-            for movie_id, score in hits
-        ]
+        "results": results
     }

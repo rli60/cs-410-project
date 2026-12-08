@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field
 
 from backend.ranking import Index, load_cleaned
 from backend.ranking import STOP
+from backend.mood_words import map_mood_words
 
 app = FastAPI(title="Movie Recommender API")
 
@@ -79,7 +80,9 @@ def extract_query_preferences(query: str) -> dict[str, list[str]]:
             genres.append(genre)
 
     tags = sorted(preference_words & tag_vocabulary)
-    return {"genres": sorted(genres), "tags": tags}
+    mood = map_mood_words(query)
+    return {"genres": sorted(set(genres) | set(mood["genres"])),
+            "tags": sorted(set(tags) | set(mood["tags"]))}
 
 
 @app.post("/api/recommendations", response_model=RecommendationResponse)

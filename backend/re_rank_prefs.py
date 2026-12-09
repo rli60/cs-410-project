@@ -55,12 +55,6 @@ def re_rank_prefs(bm25_rankings, prefs, movies_cleaned):
     re_ranked.sort(key=lambda x: x[1], reverse=True)
     return re_ranked
 
-#test to check if this works
-test_rankings = [(6, 24.0), (3, 21.0), (1, 18.0), (2, 6.0)]
-test_prefs = {"genres": ["Comedy", "Romance"], "tags": ["feel-good"]}
-
-print(re_rank_prefs(test_rankings, test_prefs, movies_cleaned))
-
 
 
 

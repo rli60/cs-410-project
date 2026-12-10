@@ -1,0 +1,301 @@
+query_number,query,method,rank,movie_id,title,relevant
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,1,254100,Roadrunner: A Film About Anthony Bourdain (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,2,144570,Kung Fu Chefs (2009),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,3,174555,New Chefs on the Block (2016),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,4,107096,Three Stars (2010),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,5,222851,Dangerous Cooking (2010),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,6,179671,A Tale of Samurai Cooking - A True Love Story (2013),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,7,260201,Boiling Point (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,8,194496,M/M (2018),0
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,9,237842,The Show About the Show (2017),0
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,10,182915,In Defense of Food (2015),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,1,254100,Roadrunner: A Film About Anthony Bourdain (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,2,260201,Boiling Point (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,3,137761,The Search for General Tso (2014),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,4,182915,In Defense of Food (2015),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,5,179671,A Tale of Samurai Cooking - A True Love Story (2013),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,6,262615,"Yum, Yum, Yum! A Taste of Cajun and Creole Cooking (1990)",1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,7,88901,"Bulli: Cooking in Progress, El (2011)",1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,8,189121,Ramen Heads (2017),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,9,158414,East Side Sushi (2014),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,10,186515,Cook Up a Storm (2017),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,1,254100,Roadrunner: A Film About Anthony Bourdain (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,2,260201,Boiling Point (2021),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,3,137761,The Search for General Tso (2014),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,4,182915,In Defense of Food (2015),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,5,179671,A Tale of Samurai Cooking - A True Love Story (2013),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,6,262615,"Yum, Yum, Yum! A Taste of Cajun and Creole Cooking (1990)",1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,7,88901,"Bulli: Cooking in Progress, El (2011)",1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,8,189121,Ramen Heads (2017),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,9,232,Eat Drink Man Woman (Yin shi nan nu) (1994),1
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,10,1621,Soul Food (1997),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,1,271461,Good Grief: A Comedy About Loss and Being Bad at It,0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,2,237842,The Show About the Show (2017),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,3,242026,Being Dead (2021),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,4,154206,Trying to Kiss the Moon (1994),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,5,5302,Breakout (1975),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,6,165847,Trapped (2016),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,7,217923,About a Teacher,0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,8,186991,About Love (2017),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,9,278118,About Love (2020),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,10,261437,About an Age (2018),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,1,191075,Paradox (2006),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,2,184157,Downrange (2017),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,3,5302,Breakout (1975),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,4,271461,Good Grief: A Comedy About Loss and Being Bad at It,0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,5,202159,Crawl (2019),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,6,125141,"Y/N: You Lie, You Die (2012)",1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,7,106475,Caught Inside (2010),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,8,59131,Are You Scared? (2006),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,9,130870,Trapped in Space (1994),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,10,169178,Clarisse or Something About Us (2015),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,1,191075,Paradox (2006),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,2,184157,Downrange (2017),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,3,202159,Crawl (2019),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,4,106475,Caught Inside (2010),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,5,125141,"Y/N: You Lie, You Die (2012)",1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,6,2956,Someone to Watch Over Me (1987),0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,7,5302,Breakout (1975),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,8,222232,Impasse,0
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,9,8340,Escape from Alcatraz (1979),1
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,10,216739,Kristen (2015),1
+3,I'm in the mood for a drama about music or musicians,TF-IDF,1,262809,In the Mood (1987),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,2,169114,Mood of the Day (2016),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,3,194496,M/M (2018),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,4,237842,The Show About the Show (2017),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,5,202721,M (2017),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,6,217923,About a Teacher,0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,7,270550,The Musicians (1960),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,8,186991,About Love (2017),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,9,261437,About an Age (2018),0
+3,I'm in the mood for a drama about music or musicians,TF-IDF,10,278118,About Love (2020),0
+3,I'm in the mood for a drama about music or musicians,BM25,1,98583,Hecho en México (2012),0
+3,I'm in the mood for a drama about music or musicians,BM25,2,549,Thirty-Two Short Films About Glenn Gould (1993),1
+3,I'm in the mood for a drama about music or musicians,BM25,3,27321,For Love or Country: The Arturo Sandoval Story (2000),1
+3,I'm in the mood for a drama about music or musicians,BM25,4,247578,Mussorgsky (1950),1
+3,I'm in the mood for a drama about music or musicians,BM25,5,132492,Sinatra: All or Nothing at All (2015),0
+3,I'm in the mood for a drama about music or musicians,BM25,6,187603,Light Up! (2017),1
+3,I'm in the mood for a drama about music or musicians,BM25,7,124494,The Fabulous Dorseys (1947),1
+3,I'm in the mood for a drama about music or musicians,BM25,8,165159,Breadcrumb Trail (2014),0
+3,I'm in the mood for a drama about music or musicians,BM25,9,120901,I'm Crazy About Iris Blond (1996),0
+3,I'm in the mood for a drama about music or musicians,BM25,10,126409,The Harmony Game (2011),0
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,1,549,Thirty-Two Short Films About Glenn Gould (1993),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,2,98583,Hecho en México (2012),0
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,3,27321,For Love or Country: The Arturo Sandoval Story (2000),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,4,187603,Light Up! (2017),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,5,247578,Mussorgsky (1950),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,6,213990,I Still Believe (2020),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,7,124494,The Fabulous Dorseys (1947),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,8,55,Georgia (1995),1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,9,54284,"Cantante, El (2007)",1
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,10,5941,Drumline (2002),1
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,1,286847,What Can You Do about It? (2019),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,2,99848,It's About You (2010),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,3,233675,Heist (2008),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,4,202653,The Can (2007),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,5,237842,The Show About the Show (2017),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,6,203835,You Can't Watch This (2019),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,7,247466,Money Heist: The Phenomenon (2020),0
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,8,200756,Living & Dying (2007),1
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,9,152206,You Can't Get Away with Murder (1939),1
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,10,140679,Bloody Friday (1972),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,1,152206,You Can't Get Away with Murder (1939),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,2,286847,What Can You Do about It? (2019),0
+4,Can you recommend a crime thriller about a heist or robbery,BM25,3,84238,Aankhen (2002),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,4,147692,Federal Bank Heist (2011),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,5,200756,Living & Dying (2007),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,6,168916,The Frontier (2015),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,7,140679,Bloody Friday (1972),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,8,189835,The Crew (2015),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,9,124320,Once a Thief (1965),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25,10,87785,Takers (2010),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,1,147692,Federal Bank Heist (2011),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,2,84238,Aankhen (2002),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,3,87785,Takers (2010),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,4,200756,Living & Dying (2007),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,5,168916,The Frontier (2015),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,6,140679,Bloody Friday (1972),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,7,217903,The Last Days of American Crime (2020),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,8,189835,The Crew (2015),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,9,98402,Nokas (2010),1
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,10,124320,Once a Thief (1965),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,1,7378,Johnson Family Vacation (2004),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,2,220996,El Revenge (2017),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,3,155956,Vacation (2008),0
+5,I want a funny comedy about a road trip or vacation,TF-IDF,4,237842,The Show About the Show (2017),0
+5,I want a funny comedy about a road trip or vacation,TF-IDF,5,137672,Vacation! (2010),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,6,139899,The Continent (2014),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,7,130069,Road Hard (2015),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,8,131628,Loaded (2014),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,9,168542,American Summer (2016),1
+5,I want a funny comedy about a road trip or vacation,TF-IDF,10,162294,Charlie & Boots (2009),1
+5,I want a funny comedy about a road trip or vacation,BM25,1,99642,Tiny Toon Adventures: How I Spent My Vacation (1992),1
+5,I want a funny comedy about a road trip or vacation,BM25,2,147845,Manson Family Vacation (2015),1
+5,I want a funny comedy about a road trip or vacation,BM25,3,206499,Between Two Ferns: The Movie (2019),1
+5,I want a funny comedy about a road trip or vacation,BM25,4,5411,Summer Holiday (1963),0
+5,I want a funny comedy about a road trip or vacation,BM25,5,7378,Johnson Family Vacation (2004),1
+5,I want a funny comedy about a road trip or vacation,BM25,6,2795,National Lampoon's Vacation (1983),1
+5,I want a funny comedy about a road trip or vacation,BM25,7,220996,El Revenge (2017),1
+5,I want a funny comedy about a road trip or vacation,BM25,8,139899,The Continent (2014),1
+5,I want a funny comedy about a road trip or vacation,BM25,9,333,Tommy Boy (1995),1
+5,I want a funny comedy about a road trip or vacation,BM25,10,136598,Vacation (2015),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,1,2795,National Lampoon's Vacation (1983),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,2,333,Tommy Boy (1995),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,3,99642,Tiny Toon Adventures: How I Spent My Vacation (1992),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,4,206499,Between Two Ferns: The Movie (2019),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,5,136598,Vacation (2015),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,6,45208,RV (2006),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,7,147845,Manson Family Vacation (2015),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,8,43652,"Comedians of Comedy, The (2005)",0
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,9,27178,In July (Im Juli) (2000),1
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,10,25991,"Long, Long Trailer, The (1953)",1
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,1,286287,Christmas Holidays (1983),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,2,279484,Falling for Christmas (2022),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,3,143982,Home for the Holidays (2005),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,4,164709,The Spirit of Christmas (2015),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,5,167454,A Christmas Eve Miracle (2015),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,6,165285,Homeless for the Holidays (2009),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,7,207680,My Best Holidays (2012),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,8,174547,The Christmas Tree (1991),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,9,210261,Christmas Around the Corner (2018),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,10,268480,Angel Falls Christmas (2021),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,1,286287,Christmas Holidays (1983),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,2,279484,Falling for Christmas (2022),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,3,143982,Home for the Holidays (2005),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,4,174547,The Christmas Tree (1991),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,5,167454,A Christmas Eve Miracle (2015),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,6,164709,The Spirit of Christmas (2015),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,7,268480,Angel Falls Christmas (2021),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,8,210261,Christmas Around the Corner (2018),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,9,158936,Help for the Holidays (2012),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,10,7289,"Silent Night, Bloody Night (1973)",0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,1,279484,Falling for Christmas (2022),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,2,268480,Angel Falls Christmas (2021),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,3,143982,Home for the Holidays (2005),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,4,4823,Serendipity (2001),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,5,174547,The Christmas Tree (1991),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,6,167454,A Christmas Eve Miracle (2015),0
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,7,164709,The Spirit of Christmas (2015),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,8,210261,Christmas Around the Corner (2018),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,9,229797,Happiest Season (2020),1
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,10,151791,A Gift Wrapped Christmas (2015),1
+7,Can you recommend an action movie about a natural disaster,TF-IDF,1,286847,What Can You Do about It? (2019),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,2,99848,It's About You (2010),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,3,105299,Tsunami: Caught on Camera (2009),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,4,171493,252: Signal of Life (2008),1
+7,Can you recommend an action movie about a natural disaster,TF-IDF,5,114033,Into the Storm (2014),1
+7,Can you recommend an action movie about a natural disaster,TF-IDF,6,176585,Tsunami: The Aftermath (2006),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,7,187705,Mystery of the Wolf (2006),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,8,127577,Natural History (2014),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,9,237842,The Show About the Show (2017),0
+7,Can you recommend an action movie about a natural disaster,TF-IDF,10,203835,You Can't Watch This (2019),0
+7,Can you recommend an action movie about a natural disaster,BM25,1,286847,What Can You Do about It? (2019),0
+7,Can you recommend an action movie about a natural disaster,BM25,2,171493,252: Signal of Life (2008),1
+7,Can you recommend an action movie about a natural disaster,BM25,3,152009,Supervolcano (2005),1
+7,Can you recommend an action movie about a natural disaster,BM25,4,114033,Into the Storm (2014),1
+7,Can you recommend an action movie about a natural disaster,BM25,5,180251,Geo-Disaster (2017),1
+7,Can you recommend an action movie about a natural disaster,BM25,6,105299,Tsunami: Caught on Camera (2009),0
+7,Can you recommend an action movie about a natural disaster,BM25,7,176585,Tsunami: The Aftermath (2006),0
+7,Can you recommend an action movie about a natural disaster,BM25,8,132796,San Andreas (2015),1
+7,Can you recommend an action movie about a natural disaster,BM25,9,101444,Big Bang in Tunguska (Das Rätsel von Tunguska) (2008),0
+7,Can you recommend an action movie about a natural disaster,BM25,10,192121,Just a Breath Away (2018),0
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,1,152009,Supervolcano (2005),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,2,171493,252: Signal of Life (2008),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,3,180251,Geo-Disaster (2017),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,4,114033,Into the Storm (2014),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,5,132796,San Andreas (2015),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,6,170605,Pandora (2016),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,7,286847,What Can You Do about It? (2019),0
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,8,105299,Tsunami: Caught on Camera (2009),0
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,9,71154,Flood (2007),1
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,10,196021,The Quake (2018),1
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,1,226556,Serious Men (2020),0
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,2,260189,Legal Action (2020),1
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,3,192145,Legal Marriage (1985),0
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,4,1709,Legal Deceit (1997),1
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,5,199099,I Feel Good (2018),0
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,6,4013,Mr. Accident (2000),0
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,7,287511,Like Me (2022),0
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,8,152250,Courted (2015),1
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,9,123765,Twilight of Honor (1963),1
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,10,66068,Indictment: The McMartin Trial (1995),1
+8,I feel like watching a serious courtroom or legal drama,BM25,1,152250,Courted (2015),1
+8,I feel like watching a serious courtroom or legal drama,BM25,2,66068,Indictment: The McMartin Trial (1995),1
+8,I feel like watching a serious courtroom or legal drama,BM25,3,133229,Court (2014),1
+8,I feel like watching a serious courtroom or legal drama,BM25,4,123765,Twilight of Honor (1963),1
+8,I feel like watching a serious courtroom or legal drama,BM25,5,189879,The Children Act (2018),1
+8,I feel like watching a serious courtroom or legal drama,BM25,6,84298,Trial (1955),1
+8,I feel like watching a serious courtroom or legal drama,BM25,7,154414,Le septième juré (1962),1
+8,I feel like watching a serious courtroom or legal drama,BM25,8,123673,The Rose Garden (1990),1
+8,I feel like watching a serious courtroom or legal drama,BM25,9,192081,Like Father (2018),0
+8,I feel like watching a serious courtroom or legal drama,BM25,10,226556,Serious Men (2020),0
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,1,66068,Indictment: The McMartin Trial (1995),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,2,152250,Courted (2015),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,3,189879,The Children Act (2018),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,4,123765,Twilight of Honor (1963),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,5,133229,Court (2014),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,6,154414,Le septième juré (1962),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,7,84298,Trial (1955),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,8,123673,The Rose Garden (1990),1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,9,84392,"Lincoln Lawyer, The (2011)",1
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,10,7018,Presumed Innocent (1990),1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,1,162740,The Houses Are Full of Smoke,0
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,2,269748,Ghosts (2020),0
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,3,61373,"Woman in Black, The (1989)",1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,4,194570,Haunted (2017),1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,5,107102,My Amityville Horror (2012),0
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,6,219525,Scary Movie (1991),1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,7,184599,The Houses October Built 2 (2017),1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,8,237842,The Show About the Show (2017),0
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,9,191805,Our House (2018),1
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,10,221164,Ghosts of War (2020),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,1,191805,Our House (2018),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,2,61373,"Woman in Black, The (1989)",1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,3,184599,The Houses October Built 2 (2017),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,4,6958,"Haunted Mansion, The (2003)",1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,5,187959,Gonjiam: Haunted Asylum (2018),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,6,221164,Ghosts of War (2020),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,7,187489,2 Bedroom 1 Bath (2014),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,8,107102,My Amityville Horror (2012),0
+9,I want a scary horror movie about ghosts or haunted houses,BM25,9,104908,Insidious: Chapter 2 (2013),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25,10,182803,Reclusion (2016),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,1,191805,Our House (2018),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,2,61373,"Woman in Black, The (1989)",1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,3,6958,"Haunted Mansion, The (2003)",1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,4,187959,Gonjiam: Haunted Asylum (2018),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,5,104908,Insidious: Chapter 2 (2013),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,6,27772,Ju-on: The Grudge (2002),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,7,221164,Ghosts of War (2020),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,8,184599,The Houses October Built 2 (2017),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,9,182803,Reclusion (2016),1
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,10,165923,The Secret of Crickley Hall (2012),1
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,1,252702,The Underdog (2018),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,2,194496,M/M (2018),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,3,237842,The Show About the Show (2017),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,4,202721,M (2017),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,5,141920,Underdog Kids (2015),1
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,6,217923,About a Teacher,0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,7,154935,For Grace (2015),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,8,186991,About Love (2017),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,9,261437,About an Age (2018),0
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,10,278118,About Love (2020),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25,1,154935,For Grace (2015),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25,2,524,Rudy (1993),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25,3,266820,American Underdog (2021),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25,4,90471,Puncture (2011),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25,5,94748,"Mighty Macs, The (2009)",1
+10,I'm looking for an inspiring sports drama about an underdog,BM25,6,5267,"Rookie, The (2002)",1
+10,I'm looking for an inspiring sports drama about an underdog,BM25,7,120901,I'm Crazy About Iris Blond (1996),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25,8,256151,"Joe Lycett: I'm About to Lose Control And I Think Joe Lycett, Live (2018)",0
+10,I'm looking for an inspiring sports drama about an underdog,BM25,9,121243,Touchback (2011),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25,10,7016,Over the Top (1987),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,1,524,Rudy (1993),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,2,154935,For Grace (2015),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,3,90471,Puncture (2011),0
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,4,94748,"Mighty Macs, The (2009)",1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,5,266820,American Underdog (2021),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,6,5267,"Rookie, The (2002)",1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,7,3359,Breaking Away (1979),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,8,121243,Touchback (2011),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,9,7016,Over the Top (1987),1
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,10,142813,Full Out (2015),1

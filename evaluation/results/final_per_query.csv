@@ -1,0 +1,31 @@
+query_number,query,method,P@5,R@5,P@10,R@10
+1,"I'm looking for a movie about cooking, chefs, or food",TF-IDF,1.0,0.217,0.8,0.348
+1,"I'm looking for a movie about cooking, chefs, or food",BM25,1.0,0.217,1.0,0.435
+1,"I'm looking for a movie about cooking, chefs, or food",BM25 + Preferences,1.0,0.217,1.0,0.435
+2,I want a suspenseful thriller about someone being trapped or trying to escape,TF-IDF,0.2,0.056,0.1,0.056
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25,0.8,0.222,0.8,0.444
+2,I want a suspenseful thriller about someone being trapped or trying to escape,BM25 + Preferences,1.0,0.278,0.8,0.444
+3,I'm in the mood for a drama about music or musicians,TF-IDF,0.0,0.0,0.0,0.0
+3,I'm in the mood for a drama about music or musicians,BM25,0.6,0.231,0.5,0.385
+3,I'm in the mood for a drama about music or musicians,BM25 + Preferences,0.8,0.308,0.9,0.692
+4,Can you recommend a crime thriller about a heist or robbery,TF-IDF,0.0,0.0,0.3,0.158
+4,Can you recommend a crime thriller about a heist or robbery,BM25,0.8,0.211,0.9,0.474
+4,Can you recommend a crime thriller about a heist or robbery,BM25 + Preferences,1.0,0.263,1.0,0.526
+5,I want a funny comedy about a road trip or vacation,TF-IDF,0.6,0.111,0.8,0.296
+5,I want a funny comedy about a road trip or vacation,BM25,0.8,0.148,0.9,0.333
+5,I want a funny comedy about a road trip or vacation,BM25 + Preferences,1.0,0.185,0.9,0.333
+6,I'm looking for a romantic movie set around Christmas or the holidays,TF-IDF,0.6,0.273,0.5,0.455
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25,0.4,0.182,0.5,0.455
+6,I'm looking for a romantic movie set around Christmas or the holidays,BM25 + Preferences,0.8,0.364,0.8,0.727
+7,Can you recommend an action movie about a natural disaster,TF-IDF,0.4,0.167,0.2,0.167
+7,Can you recommend an action movie about a natural disaster,BM25,0.8,0.333,0.5,0.417
+7,Can you recommend an action movie about a natural disaster,BM25 + Preferences,1.0,0.417,0.8,0.667
+8,I feel like watching a serious courtroom or legal drama,TF-IDF,0.4,0.091,0.5,0.227
+8,I feel like watching a serious courtroom or legal drama,BM25,1.0,0.227,0.8,0.364
+8,I feel like watching a serious courtroom or legal drama,BM25 + Preferences,1.0,0.227,1.0,0.455
+9,I want a scary horror movie about ghosts or haunted houses,TF-IDF,0.4,0.095,0.6,0.286
+9,I want a scary horror movie about ghosts or haunted houses,BM25,1.0,0.238,0.9,0.429
+9,I want a scary horror movie about ghosts or haunted houses,BM25 + Preferences,1.0,0.238,1.0,0.476
+10,I'm looking for an inspiring sports drama about an underdog,TF-IDF,0.2,0.071,0.1,0.071
+10,I'm looking for an inspiring sports drama about an underdog,BM25,0.6,0.214,0.6,0.429
+10,I'm looking for an inspiring sports drama about an underdog,BM25 + Preferences,0.6,0.214,0.8,0.571

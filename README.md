@@ -19,7 +19,7 @@ The cleaned MovieLens catalog is loaded once when the API starts. Each indexed m
 
 ## Model Evaluation
 
-We evaluated TF-IDF, BM25, and BM25 with preference reranking using 10 natural-language search queries and 297 labeled movie candidates. We compared the ranking methods using Precision@5, Recall@5, Precision@10, and Recall@10.
+We evaluated TF-IDF, BM25, and BM25 with preference reranking using natural-language search queries and 297 labeled movie candidates. We compared the ranking methods using Precision@5, Recall@5, Precision@10, and Recall@10.
 
 | Method | Precision@5 | Recall@5 | Precision@10 | Recall@10 |
 |---|---|---|---|---|

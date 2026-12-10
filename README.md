@@ -16,6 +16,27 @@ The cleaned MovieLens catalog is loaded once when the API starts. Each indexed m
 - **BM25 with preference reranking:** Retrieves matches by term relevance using document frequency and document length, then reranks them using genre and tag preferences extracted from the query. Matching genres receive a larger bonus than matching tags, and the original BM25 score is normalized before reranking. This is the default method.
 - **TF-IDF:** Scores matches using cosine similarity over TF-IDF vectors.
 
+
+## Model Evaluation
+
+We evaluated TF-IDF, BM25, and BM25 with preference reranking using 10 natural-language search queries and 297 labeled movie candidates. We compared the ranking methods using Precision@5, Recall@5, Precision@10, and Recall@10.
+
+| Method | Precision@5 | Recall@5 | Precision@10 | Recall@10 |
+|---|---|---|---|---|
+| TF-IDF | 0.380 | 0.108 | 0.390 | 0.206 |
+| BM25 | 0.780 | 0.222 | 0.740 | 0.416 |
+| BM25 + Preferences | 0.920 | 0.271 | 0.900 | 0.533 |
+
+BM25 with preference reranking performed best overall, improving Precision@10 from 0.74 to 0.90 compared to regular BM25.
+
+To run the evaluation from the project root:
+
+```
+python evaluation/final_eval.py --evaluate
+```
+
+The evaluation results are saved in `evaluation/results/`, including overall scores, per-query results, and ranked movie recommendations.
+
 ## API
 
 The backend is built with FastAPI and exposes the following endpoint:
